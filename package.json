@@ -1,18 +1,15 @@
 {
   "name": "bfhl-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "Chitkara Qualifier 1 API",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
   "dependencies": {
-    "axios": "^1.13.5",
-    "dotenv": "^17.2.4",
-    "express": "^5.2.1"
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
   }
 }
